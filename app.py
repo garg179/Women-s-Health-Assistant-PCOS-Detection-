@@ -11,7 +11,7 @@ from tensorflow.keras.preprocessing.image import img_to_array
 pcos_model = joblib.load('model\exported_model\data_model.pkl')
 
 # Load the trained image model
-image_model = load_model('model\exported_model\image_model.keras')
+image_model = load_model('model\exported_model\image_model.keras')  
 
 # Main Title
 st.title("Women's Health Assistant")
@@ -28,7 +28,7 @@ navigation = st.sidebar.selectbox(
 # Home Section
 if navigation == "🏠 Home":
     st.header("Welcome to Women's Health Assistant")
-    st.write("""
+    st.write(""" 
         This application provides several features:
         - 🖼️ **Image-based PCOS Detection**: Uses an image of an ultrasound to detect PCOS.
         - 🩺 **PCOS Detection**: Predicts if a person is at risk of Polycystic Ovary Syndrome (PCOS) based on medical parameters.
