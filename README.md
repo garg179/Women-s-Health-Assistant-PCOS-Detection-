@@ -35,7 +35,6 @@ This project was developed as a minor project during B.Tech studies, focusing on
 1. **Clone the Repository**:
    ```
    git clone <repository-url>
-   cd Last_yr_btech_proj/Minor_project/PCOS_Detection
    ```
 
 2. **Install Dependencies**:
